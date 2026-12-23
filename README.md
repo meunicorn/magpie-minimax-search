@@ -61,3 +61,7 @@ Version 1.1.0 was tested with mocked HTTP responses under the [Magpie 0.1.7042 s
 [Issues](https://github.com/meunicorn/magpie-minimax-search/issues) · 请提供 Magpie 版本、区域和错误码。请勿上传密钥、个人查询词、完整日志或配置文件。
 
 Include the Magpie version, region and error code. Keep API keys, private queries, full logs and configuration files out of public reports.
+
+## 许可证 / License
+
+[MIT](LICENSE) © 2026 meunicorn
