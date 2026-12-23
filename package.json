@@ -1,0 +1,35 @@
+{
+  "name": "magpie-minimax-search",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs"
+  ],
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "description": "MiniMax M Plan web search for Magpie with separate China and Global API keys.",
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "minimax",
+    "web-search"
+  ],
+  "magpie": {
+    "name": "MiniMax M Plan Search",
+    "summary": {
+      "en": "Search the web with separate MiniMax China and Global M Plan keys.",
+      "zh": "使用独立的 MiniMax 中国区和海外区 M Plan 密钥进行网页搜索。"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meunicorn/magpie-minimax-search.git"
+  },
+  "homepage": "https://github.com/meunicorn/magpie-minimax-search#readme",
+  "bugs": {
+    "url": "https://github.com/meunicorn/magpie-minimax-search/issues"
+  }
+}

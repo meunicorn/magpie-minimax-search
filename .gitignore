@@ -1,0 +1,6 @@
+.env*
+node_modules/
+*.tgz
+.DS_Store
+providers.json*
+settings.json*
